@@ -3,10 +3,6 @@ AI Bird Detection System (YOLOv8)
 A real-time bird detection system built using YOLOv8 and OpenCV.
 This project detects birds from a webcam feed and displays bounding boxes with confidence scores.
 
-⚠️ Current Status:
-This repository currently contains only the AI detection module.
-Hardware integration (Arduino + deterrent system) is planned for future development.
-
 Project Overview
 
 This project uses a custom-trained YOLOv8 model to detect birds in real time from a webcam feed.
@@ -111,11 +107,3 @@ No detections
 Verify the model path is correct,
 Ensure the webcam is accessible,
 Lower the confidence threshold slightly
-
-Future Work
-
-Arduino integration,
-Pan-tilt servo tracking,
-Visual deterrent activation,
-Edge device deployment (Jetson / Raspberry Pi),
-Field testing in agricultural environments
